@@ -1200,13 +1200,13 @@
  },
  {
   "fecha": "2026-12-20",
-  "muestras": 4,
-  "p2pVenta": 1094.9965,
+  "muestras": 5,
+  "p2pVenta": 1093.2452,
   "ventaMin": 1089.9293,
   "ventaMax": 1094.9965,
-  "p2pCompra": 1103.1059,
+  "p2pCompra": 1103.0039,
   "bcvUsd": 940.7704,
   "bcvEur": 1006.78425896,
-  "actualizado": "2026-12-20T20:08:07.443Z"
+  "actualizado": "2026-12-20T23:39:10.483Z"
  }
 ]
